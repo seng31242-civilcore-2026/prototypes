@@ -1,0 +1,19 @@
+@startsalt
+{+
+{* CivilCore Web - Owner Dashboard }
+{= Global Project Portfolio Overview }
+--
+{T
+ Project Name | Status | Completion | Cost vs Budget | Alerts
+ City Center Plaza | Active | 45% | On Budget | None
+ Highway Ext. 4 | Delayed | 72% | 5% Overrun | [!] Labor Shortage
+ Riverside Complex | Active | 15% | Under Budget | None
+}
+--
+{= Recent System Alerts }
+[!] Highway Ext. 4: Delayed due to severe weather. (2026-06-10)
+[!] Highway Ext. 4: Material cost exceeds baseline by 5%.
+--
+[Export Global Report (PDF)]
+}
+@endsalt

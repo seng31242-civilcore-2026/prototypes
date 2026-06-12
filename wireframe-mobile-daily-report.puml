@@ -1,0 +1,26 @@
+@startsalt
+{+
+{* CivilCore Mobile }
+{= Submit Daily Report }
+--
+Project: | ^City Center Plaza^
+Date: | "2026-06-12"
+Weather: | ^Sunny^
+--
+{= Completed Tasks (BOQ) }
+[X] Site Clearing
+[ ] Trench Excavation
+[ ] Concrete Pouring
+--
+{= Labor & Materials }
+Skilled Workers: | "5"
+Unskilled Workers: | "12"
+Materials Used: | [ + Add Material Log ]
+--
+{= Media & Issues }
+[ Capture Geo-Tagged Photo ]
+[ ! Log an Issue / Snag ]
+--
+[ Submit Report ] | [ Save to Cache (Offline) ]
+}
+@endsalt
